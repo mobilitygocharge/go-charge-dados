@@ -1,14 +1,14 @@
 {
- "recolhido": "2026-11-22T12:40:38+00:00",
- "publicationTime": "2026-11-22T10:16:29.086+01:00",
- "bytes": 83911616,
- "sites": 12145,
+ "recolhido": "2026-11-29T13:30:41+00:00",
+ "publicationTime": "2026-11-29T10:16:27.515+01:00",
+ "bytes": 84078106,
+ "sites": 12160,
  "ignorados": 1,
- "points": 35989,
- "conns": 43195,
- "stations": 12145,
- "kw_sum": 1722428,
- "dc50": 11016,
+ "points": 36112,
+ "conns": 43320,
+ "stations": 12160,
+ "kw_sum": 1723600,
+ "dc50": 11018,
  "hpc150": 3632,
  "operadores_top": [
   [
