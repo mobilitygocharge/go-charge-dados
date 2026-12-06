@@ -1,15 +1,15 @@
 {
- "recolhido": "2026-11-29T13:30:41+00:00",
- "publicationTime": "2026-11-29T10:16:27.515+01:00",
- "bytes": 84078106,
- "sites": 12160,
+ "recolhido": "2026-12-06T13:39:48+00:00",
+ "publicationTime": "2026-12-06T10:16:31.817+01:00",
+ "bytes": 84220941,
+ "sites": 12177,
  "ignorados": 1,
- "points": 36112,
- "conns": 43320,
- "stations": 12160,
- "kw_sum": 1723600,
- "dc50": 11018,
- "hpc150": 3632,
+ "points": 36195,
+ "conns": 43405,
+ "stations": 12177,
+ "kw_sum": 1738413,
+ "dc50": 11081,
+ "hpc150": 3673,
  "operadores_top": [
   [
    "ENDESA X WAY, S.L.",
@@ -25,7 +25,7 @@
   ],
   [
    "CHARGING TOGETHER SL",
-   540
+   556
   ],
   [
    "Etecnic Movilidad Electrica, SRL",
