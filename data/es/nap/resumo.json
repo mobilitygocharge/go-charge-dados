@@ -1,15 +1,15 @@
 {
- "recolhido": "2026-12-06T13:39:48+00:00",
- "publicationTime": "2026-12-06T10:16:31.817+01:00",
- "bytes": 84220941,
- "sites": 12177,
+ "recolhido": "2026-12-13T19:13:26+00:00",
+ "publicationTime": "2026-12-13T10:16:31.845+01:00",
+ "bytes": 84417022,
+ "sites": 12202,
  "ignorados": 1,
- "points": 36195,
- "conns": 43405,
- "stations": 12177,
- "kw_sum": 1738413,
- "dc50": 11081,
- "hpc150": 3673,
+ "points": 36301,
+ "conns": 43515,
+ "stations": 12202,
+ "kw_sum": 1746421,
+ "dc50": 11127,
+ "hpc150": 3703,
  "operadores_top": [
   [
    "ENDESA X WAY, S.L.",
@@ -17,7 +17,7 @@
   ],
   [
    "IBERDROLA CLIENTES S.A.U",
-   2769
+   2788
   ],
   [
    "REPSOL SOLUCIONES ENERGÉTICAS SA",
@@ -41,7 +41,7 @@
   ],
   [
    "Wenea Services Spain, S.L.",
-   234
+   235
   ],
   [
    "TotalEnergies Charging Services España, SLU",
